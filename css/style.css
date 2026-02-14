@@ -1,0 +1,147 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to bottom, #ff9a9e, #fad0c4);
+    text-align: center;
+    overflow-y: auto; /* allow scrolling on small screens */
+    -webkit-font-smoothing:antialiased;
+}
+
+.hidden {
+    display: none;
+}
+
+.fase {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+
+.imagenes {
+  width: 200px;
+  height: 200px;
+  margin: 20px auto;
+  background: #eee;
+  background: rgba(255, 255, 255, 0.2); /* blanco con 20% de opacidad */
+  border-radius: 10px;                  /* opcional, esquinas suaves */
+  display: flex;
+  max-width: 100%;
+
+}
+
+.imagenes img {
+  max-width: 100%;   /* nunca más ancho que el contenedor */
+  max-height: 100%;  /* nunca más alto que el contenedor */
+  object-fit: contain; /* se ajusta manteniendo proporción */
+  display: block;
+  margin: 0 auto;
+}
+
+
+.chat-box {
+  display: flex;
+  flex-direction: column;
+  width: 90%;
+  max-width: 400px;
+  height: 150px;
+  margin: 20px auto;
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: left;
+  overflow-y: auto;
+  background: #fff;
+  border-radius: 8px;
+  
+}
+
+#chat1, #chat2 {
+  background-image: url("../assets/fondo.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-color: rgba(0,0,0,0.4); /* capa oscura transparente */
+  background-blend-mode: multiply;   /* mezcla color + imagen */
+}
+
+
+.botones {
+  margin-top: 20px;
+}
+
+button {
+  padding: 10px 20px;
+  margin: 10px;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+#btn-si, #btn-si2 {
+  background: #4CAF50;
+  color: white;
+  border: none;
+  transition: transform 0.3s;
+}
+
+#btn-no, #btn-no2 {
+  background: #f44336;
+  color: white;
+  border: none;
+  position: relative;
+}
+
+/* Mensajes del chat */
+.mensaje-sistema {
+  display: inline-block;
+  max-width: 70%;
+  background: #eee;
+  padding: 5px 10px;
+  margin: 5px;
+  border-radius: 8px;
+  text-align: left;
+  word-wrap: break-word;
+  align-self: flex-start;
+}
+
+.mensaje-usuario {
+  display: inline-block;
+  max-width: 70%;
+  background: #d1ffd1;
+  padding: 5px 10px;
+  margin: 5px;
+  border-radius: 8px;
+  text-align: right;
+  word-wrap: break-word;
+  align-self: flex-end;
+}
+
+
+@media (max-width: 600px) {
+  .carta {
+    width: 95%;
+    max-width: none;
+    font-size: 16px;
+  }
+
+  .contenido-carta {
+    font-size: 20px; /* texto más grande en móvil */
+  }
+
+  .chat-box {
+    font-size: 14px;
+  }
+}
+
+.chat-box {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}

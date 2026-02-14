@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Carta Interactiva</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/carta.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Marck+Script&display=swap" rel="stylesheet">
+<body>
+
+  <audio id="musicaFondo" autoplay loop>
+    <source src="assets/CARRUSEL.mp3" type="audio/mp3">
+    Tu navegador no soporta audio.
+  </audio>
+
+  <!-- Fase 1: pedir ser mi novia -->
+  <div id="fase1" class="fase">
+    <h1>¡Feliz San Valentín, Mayi!</h1>
+    <h2>¿Quieres ser mi novia?</h2>
+    <div class="imagenes" id="imagenes1"></div>
+    <div class="chat-box" id="chat1"></div>
+    <div class="botones">
+      <button id="btn-si">Sí</button>
+      <button id="btn-no">No</button>
+    </div>
+  </div>
+
+  <!-- Fase 2: sorpresa -->
+  <div id="fase2" class="fase" style="display:none;">
+  <h2 id="mensajeSiFase1"></h2>
+  <div class="sorpresa">
+    <p>Hay una sorpresa más, ¿quieres verla?</p>
+    <div class="imagenes" id="imagenes2"></div>
+    <div class="botones">
+      <button id="btn-si2">Sí</button>
+      <button id="btn-no2">No</button>
+    </div>
+  </div>
+  <div class="chat-box" id="chat2" style="display:none;"></div>
+</div>
+
+
+<!-- Fase 3: carta -->
+<div class="emoji-lluvia"></div>
+<div id="fase3" class="fase" style="display:none;">
+  
+    <div class="contenedor">
+            <div class="envoltura-sobre">
+                <div class="sobre">
+                    <div class="carta">
+                        <div class="contenido">
+                            <h2><strong>Querída Mayi Delilah</strong></h2>
+                            <br>
+                            <p>En cumplimiento de la solicitud oficial emitida por la señorita que domina la ciudad, el ranchito y probablemente el universo paralelo, presento esta carta donde explico 
+                            <strong>qué de lo que me has enseñado he aplicado a mi vida</strong> y <strong>cómo ha mejorado gracias a ti</strong>.
+                            </p>
+                            <br>
+                            <p>
+                            Aviso importante: No se mencionará el tema de la coca-cola debido a restricciones explícitas 
+                            establecidas por la dueña del changarro.
+                            </p>
+                            
+                            <hr>
+                            <br>
+                            <h2>Capítulo 1: Lecciones que aplico (aunque tú no lo notes)</h2>
+                            <br>
+                            <p>De ti aprendí que:</p>
+
+                            <ul>
+                                <li>Ser fuerte no es no llorar, es levantarse aunque estés cansada.</li>
+                                <li>Cuidar a otros es una forma silenciosa de amar.</li>
+                                <li>El humor puede salvar días enteros.</li>
+                                <li>La paciencia no es debilidad, es madurez.</li>
+                                <li>Se puede estar sin energía y aun así seguir siendo luz.</li>
+                            </ul>
+
+                            <p>
+                                He aplicado eso en mi vida. Soy más paciente. Escucho más. 
+                                Intento no huir cuando las cosas se ponen difíciles, hasta aplico la de "no sé que venga, pero a resolver, que Mayi no se fijó en un lloros". 
+                                <strong>Aprendí a quedarme.</strong>
+                            </p>
+
+                            <hr>
+
+                            <h2>Capítulo 2: Cómo mejoró mi vida desde que llegaste</h2>
+                            <br>
+                            <p>
+                                Desde que estás en mi vida:
+                            </p>
+                            <br>
+                            <ul>
+                                <li>Los planes a futuro ya no son en singular.</li>
+                                <li>Las canciones tienen rostro.</li>
+                                <li>Las fechas tienen significado.</li>
+                                <li>El amor dejó de ser idea y se volvió algo real.</li>
+                            </ul>
+                            <br>
+                            <p>
+                                Me enseñaste que amar no es intensidad vacía. 
+                                Es <em>presencia</em>. Incluso cuando no hablamos tanto te siento y sé que estás ahí.
+                            </p>
+
+                            <hr>
+                            <br>
+                            <h2>Capítulo 3: Archivo protegido (momentos que guardo)</h2>
+                            <br>
+                            <p>
+                                Guardo conmigo:
+                            </p>
+                            <br>
+                            <ul>
+                                <li>La vez que me declaré y sentí que el corazón no cabía en mi pecho.</li>
+                                <li>El día en que me dijiste que me querías y me sentí como si el mundo se detuviera.</li>
+                                <li>Cuando te tomaste el tiempo de leer toda mi carta y respondiste a todas y cada una de mis declaraciones declarando las tuyas hacia mí ❤️.</li>
+                                <li>La primera vez en que me pediste que estuvieramos solos en llamada.</li>
+                                <li>Nuestras conversaciones largas, profundas y a veces absurdas.</li>
+                                <li>Tus mensajes cuando estás cansada y notas de voz cuando despiertas, amo oír tu voz</li>
+                                <li>Los momentos que sentí que te perdía y entendí cuánto significas para mí.</li>
+                            </ul>
+                            <br>
+                            <p>
+                                No sigo aquí por costumbre. 
+                                <strong><u>Sigo aquí porque te elijo a ti, Mayi.</u></strong>
+                            </p>
+
+                            <hr>
+                            <br>
+                            <h2>Capítulo 4: Lo que significas para mí</h2>
+                            <br>
+                            <p>
+                                No eres solo alguien especial. 
+                                <strong>Eres la persona que cambió mi manera de sentir.</strong>
+                            </p>
+                            <br>
+                            <p>
+                                Me gustas.<br>
+                                Te quiero.<br>
+                                Te amo.<br>
+                                Y no lo digo como frase bonita de 14 de febrero.
+                            </p>
+                            <br>
+                            <p>
+                              Te amo cuando eres fuerte.<br>
+                              Te amo cuando estás cansada.<br>
+                              Te amo cuando dudas de ti.<br>
+                              Te amo cuando te sientes triste.<br>
+                              Te amo cuando te sientes feliz.<br>
+                              Te amo cuando me cuentas tus cosas.<br>
+                              Te amo cuando haces bromas que solo tú entiendes.<br>
+                              Te amo cuando me haces reír.<br>
+                              Te amo cuando me haces enojar.<br>
+                              Te amo cuando me haces sentir cosas que no sabía que podía sentir.<br>
+                              Te amo cuando me haces sentir amado.<br>
+                              Te amo cuando me haces sentir que soy suficiente.<br>
+                              Te amo cuando me haces sentir que soy mejor persona.<br>
+                              Te amo cuando me haces sentir que soy amado por alguien tan increíble como tú.<br>
+                              Te amo cuando me haces dar cuenta de la suerte de tenerte.<br>
+                              Te amo cuando el mundo se siente difícil y tú eres mi refugio.<br>
+                              Te amo cuando me haces sentir que no importa lo que pase, siempre tendremos algo especial.<br>
+                            </p>
+                            
+                            <hr>
+                            <br>
+                            <h2>Capítulo 5: Deseo pendiente</h2>
+                            <br>
+                            <p>
+                                Quiero verte. No en teoría. No en “algún día”.
+                            </p>
+                            <br>
+                            <p>
+                                Quiero caminar contigo, invitarte una pizza grasosa sin importar que estemos en un lugar elegante, abrazarte sin razón, hacerte reír hasta que te duela el estómago, compartir momentos simples y complejos, apoyarte en tus días difíciles, celebrar tus logros, y simplemente estar ahí para ti.
+                                escuchar tu risa en vivo y confirmar que todo esto valió la espera.
+                            </p>
+                            <br>
+                            <p>
+                              Espero de ti algo muy simple:
+                            </p>
+                            <br>
+                            <ul>
+                                <li>Que sigas siendo tú.</li>
+                                <li>Que no te apagues.</li>
+                                <li>Que me permitas acompañarte.</li>
+                                <li>Que construyamos algo real, paciente y bonito, como la casa del cochinito maistro.</li>
+                                <li>Que sobre todas las cosas y más importante: <h2><strong>Que seas feliz.</strong></h2></li>
+                            </ul>
+
+                            <hr>
+                            <br>
+                            <p>
+                                Si algún día decido marcarte solo para escucharte respirar del otro lado,
+                                probablemente sería para decirte algo así:
+                            </p>
+                            <br>
+                            <p>
+                                <strong>cinco</strong> minutos contigo bastan para arreglarme el día.<br>
+                                <strong>cinco</strong> veces volvería a elegirte, incluso sabiendo que amar requiere valentía.<br>
+                                <strong>ocho</strong> razones tengo para admirarte, y me quedo corto.<br>
+                                <strong>uno</strong> sola sonrisa tuya cambia completamente mi ánimo.<br>
+                                <strong>uno</strong> promesa te hago: no irme cuando las cosas se pongan difíciles.<br>
+                                <strong>cero</strong> dudas me quedan cuando pienso en lo que significas para mí.<br>
+                                <strong>cuatro</strong> letras resumen lo que siento por ti: <strong>AMOR</strong>.<br>
+                                <strong>dos</strong> manos quiero tomar cuando por fin estemos frente a frente.<br>
+                                <strong>cuatro</strong> estaciones quiero vivir contigo, sin prisas y sin miedo.<br>
+                                <strong>dos</strong> corazones aprendiendo a latir en el mismo ritmo, sin prisas ni presiones.
+                            </p>
+                            <br>
+                            <h2>Anexo secreto</h2>
+                            <br>
+                            <p>
+                                Si lees entre líneas, quizás encuentres un número oculto. 
+                                Porque algún día voy a necesitar llamarte y decirte:
+                            </p>
+                            <br>
+                            <p>
+                                <em>“Alistate, en cinco munutos paso por ti”</em>
+                            </p>
+
+                            <hr>
+
+                            <h3>Conclusión</h3>
+                            <br>
+                            <p>
+                                Este no es solo una carta más.
+                                Es evidencia de que dejaste huella.
+                            </p>
+                            <br>
+                            <p>
+                                Gracias por enseñarme sin dar clases.
+                                Gracias por quedarte.
+                                Gracias por ser tú.
+                                Gracias por ser mi persona favorita en el mundo.
+                                Gracias por seguir conmigo a pesar de mis defectos, mis inseguridades y mis momentos difíciles.
+                                Gracias por ser tú.
+                                Gracias por ser mi amiga, mi compañera, mi confidente, mi amor.
+                            </p>
+                            <br>
+                            <p>
+                                <strong>Feliz 14 de febrero, Mayi.</strong>
+                            </p>
+                            <br>
+                            <p>
+                                Siempre contigo,<br>
+                                <strong>Zahir.</strong>
+                            </p>
+                        </div>
+                    </div>
+                    <div class="emoji-lluvia"></div>
+
+                </div>
+                <div class="corazon"></div>
+                <div class="solapa-derecha"></div>
+                <div class="solapa-izquierda"></div>
+            </div>
+        </div>
+</div>
+
+
+
+
+<script src="script.js"></script>
+<script src="sobre.js"></script>
+</body>
+</html>
